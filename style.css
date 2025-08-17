@@ -1,0 +1,8 @@
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Simple transition for better UX */
+.transition-all {
+    transition: all 0.3s ease-in-out;
+}
